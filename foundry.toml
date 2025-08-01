@@ -1,0 +1,16 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+
+# [compiler]
+# optimizer = true
+# optimizer_runs=300
+# via_ir = true
+# rpc_endpoints = { eth = "https://eth-sepolia.g.alchemy.com/v2/mwHkM74gwkO6kdWQKCYBRWdbDUnhZB7E", arb = "https://arb-sepolia.g.alchemy.com/v2/mwHkM74gwkO6kdWQKCYBRWdbDUnhZB7E", zksync = "https://sepolia.era.zksync.dev"}
+rpc_endpoints = { sepolia = "https://eth-sepolia.g.alchemy.com/v2/KPMWvUx8R0eZC9GbkUr8L_Ra1xbDqL8Z", arb-sepolia = "https://arb-sepolia.g.alchemy.com/v2/vANnQaIELdMeP8YW9v3U2"}
+
+
+remappings=['@chainlink-local/=lib/chainlink-local/',"@ccip/=lib/ccip/","openzeppelin-contracts=/lib/openzeppelin-contracts/contracts"]
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
